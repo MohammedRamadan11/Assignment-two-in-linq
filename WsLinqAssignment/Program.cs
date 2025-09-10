@@ -1,5 +1,5 @@
-﻿using static WsLinqAssignment.ListGenerators;
-namespace WsLinqAssignment
+﻿using static LinqAssignment.ListGenerators;
+namespace LinqAssignment
 {
     class EqualityComparer : IEqualityComparer<string>
     {
@@ -174,4 +174,5 @@ namespace WsLinqAssignment
 
         }
     }
+
 }
